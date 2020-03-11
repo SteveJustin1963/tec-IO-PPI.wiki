@@ -1,4 +1,4 @@
-Welcome to the tec-PPI-IO wiki!
+Welcome to the tec-IO-PPI wiki!
 
 
 ## Abstract
