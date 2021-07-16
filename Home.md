@@ -1,48 +1,16 @@
-Welcome to the tec-IO-PPI wiki!
-
-
-## Abstract
-
-
-
-## Introduction 
+ 
 TEC-1 addon using 24 port PPI 8255, a PPI parallel input / output chip. 
  
-
-
-## Observe and Question 
-
-"Interestingly...I also found code that ...There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. ...Should be interesting!" (Robertson. Jim 2019 )
-
+ 
 Why not have a open 24 port IO addon?
+ 
 
-## Theory - testable
-very simple circuit
-
-## Prediction
-
-## Method 
-1. draft cct
-2. code it
-3. test it
-
+ 
 ## Circuit
 https://easyeda.com/editor#id=4fd98e28aef24e9f8ccac86fc7e77637
 
-
-## Test
-
-## Report, figures, tables
-
-## Results
-
-## Discuss objectively, scientific significance 
-
-## Conclusion 
-
-## Acknowledgements
-Jim Robertson 
-
+ 
+ 
 
 ## References
 "Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC 
@@ -54,6 +22,5 @@ http://www.cpcwiki.eu/index.php/Z80_PIO
 https://au.rs-online.com/web/p/microcontrollers/6259084
 
 
-
-## Iterate, new hypotheses or predictions
+ 
 
